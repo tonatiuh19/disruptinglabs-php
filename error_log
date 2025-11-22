@@ -1,0 +1,24 @@
+[21-Nov-2025 17:48:15 America/Mexico_City] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'disruptinglabs_admin'@'mx50.hostgator.mx' (using password: YES) in /home3/alanchat/garbrix.com/disrupting/db_cnn/cnn.php:8
+Stack trace:
+#0 /home3/alanchat/garbrix.com/disrupting/db_cnn/cnn.php(8): mysqli->__construct('mx50.hostgator....', 'disruptinglabs_...', Object(SensitiveParameterValue), 'alanchat_disrup...')
+#1 /home3/alanchat/garbrix.com/disrupting/contact.php(12): require_once('/home3/alanchat...')
+#2 {main}
+  thrown in /home3/alanchat/garbrix.com/disrupting/db_cnn/cnn.php on line 8
+[21-Nov-2025 17:48:39 America/Mexico_City] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'disruptinglabs_admin'@'mx50.hostgator.mx' (using password: YES) in /home3/alanchat/garbrix.com/disrupting/db_cnn/cnn.php:8
+Stack trace:
+#0 /home3/alanchat/garbrix.com/disrupting/db_cnn/cnn.php(8): mysqli->__construct('mx50.hostgator....', 'disruptinglabs_...', Object(SensitiveParameterValue), 'alanchat_disrup...')
+#1 /home3/alanchat/garbrix.com/disrupting/visitors.php(12): require_once('/home3/alanchat...')
+#2 {main}
+  thrown in /home3/alanchat/garbrix.com/disrupting/db_cnn/cnn.php on line 8
+[21-Nov-2025 17:59:37 America/Mexico_City] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'disruptinglabs_admin'@'mx50.hostgator.mx' (using password: YES) in /home3/alanchat/garbrix.com/disrupting/db_cnn/cnn.php:8
+Stack trace:
+#0 /home3/alanchat/garbrix.com/disrupting/db_cnn/cnn.php(8): mysqli->__construct('mx50.hostgator....', 'disruptinglabs_...', Object(SensitiveParameterValue), 'alanchat_disrup...')
+#1 /home3/alanchat/garbrix.com/disrupting/visitors.php(12): require_once('/home3/alanchat...')
+#2 {main}
+  thrown in /home3/alanchat/garbrix.com/disrupting/db_cnn/cnn.php on line 8
+[21-Nov-2025 17:59:38 America/Mexico_City] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'disruptinglabs_admin'@'mx50.hostgator.mx' (using password: YES) in /home3/alanchat/garbrix.com/disrupting/db_cnn/cnn.php:8
+Stack trace:
+#0 /home3/alanchat/garbrix.com/disrupting/db_cnn/cnn.php(8): mysqli->__construct('mx50.hostgator....', 'disruptinglabs_...', Object(SensitiveParameterValue), 'alanchat_disrup...')
+#1 /home3/alanchat/garbrix.com/disrupting/visitors.php(12): require_once('/home3/alanchat...')
+#2 {main}
+  thrown in /home3/alanchat/garbrix.com/disrupting/db_cnn/cnn.php on line 8
